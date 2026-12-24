@@ -52,7 +52,7 @@ src/
   App.tsx           side panel, undo, sharing
 ```
 
-React, TypeScript (strict) and Vite. The canvas is written by hand, with no graph library.
+React, TypeScript (strict) and Vite. The canvas uses no graph library.
 
 ## Run it
 
