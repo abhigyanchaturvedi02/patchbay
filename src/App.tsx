@@ -118,7 +118,7 @@ export function App() {
             {busy ? <button type="button" onClick={() => { job.current?.abort(); setBusy(false); void run(graph); }}>Stop</button> : <button className="solid" disabled={!key.trim()}>Ask Claude</button>}</form>}
         </aside>
       </main>
-      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. <a href="https://github.com/abhigyanchaturvedi02/patchbay">Source</a></footer>
+      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. <a href="https://github.com/abhigyanchaturvedi02/patchbay">Source</a> · <a href="privacy/">Privacy</a></footer>
     </>
   );
 }
